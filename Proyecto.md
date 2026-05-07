@@ -1,6 +1,6 @@
 # Proyecto
 
-Aquí podrás encontrar todas las secciones para poder implementar tu proyecto de manera rápida y simple.
+Aquí estará el proyecto que se esté implementando actualmente.
 
 ## Índice de navegación
 
