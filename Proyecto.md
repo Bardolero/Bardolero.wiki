@@ -1,6 +1,5 @@
 # Proyecto
-
-Aquí estará el proyecto que se esté implementando actualmente.
+Definición del proyecto
 
 ## Índice de navegación
 
