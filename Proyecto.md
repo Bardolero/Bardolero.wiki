@@ -1,6 +1,6 @@
-# Proyecto
+# Definición delProyecto
 
-Definición del proyecto
+En este apartado puedes ver la definición del proyecto.
 
 ## Índice de navegación
 
